@@ -1,0 +1,55 @@
+{
+  "split_date": "2024-08-05",
+  "train_rows": 3375,
+  "test_rows": 1125,
+  "models": {
+    "fundamental": {
+      "features": [
+        "revenue_growth",
+        "profit_margin",
+        "debt_to_equity"
+      ],
+      "train_accuracy": 0.7754074074074074,
+      "test_accuracy_preview": 0.7697777777777778
+    },
+    "technical": {
+      "features": [
+        "momentum_20d",
+        "sma_ratio",
+        "rsi"
+      ],
+      "train_accuracy": 0.7481481481481481,
+      "test_accuracy_preview": 0.7422222222222222
+    },
+    "sentiment": {
+      "features": [
+        "sentiment_score"
+      ],
+      "train_accuracy": 0.5961481481481481,
+      "test_accuracy_preview": 0.6053333333333333
+    },
+    "risk": {
+      "features": [
+        "volatility_20d",
+        "debt_to_equity"
+      ],
+      "train_accuracy": 0.5896296296296296,
+      "test_accuracy_preview": 0.5742222222222222
+    },
+    "baseline": {
+      "features": [
+        "revenue_growth",
+        "profit_margin",
+        "debt_to_equity",
+        "momentum_20d",
+        "sma_ratio",
+        "rsi",
+        "sentiment_score",
+        "volatility_20d"
+      ],
+      "train_accuracy": 0.864,
+      "test_accuracy_preview": 0.8604444444444445
+    }
+  },
+  "training_note": "Chronological 75/25 split; test preview is descriptive. Final evaluation is in evaluate.py."
+}
