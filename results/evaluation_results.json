@@ -1,0 +1,68 @@
+{
+  "dataset": "Synthetic StockMind benchmark; not real market data",
+  "split": {
+    "train_before": "2024-08-04",
+    "test_from": "2024-08-05",
+    "test_rows": 1125
+  },
+  "classification": {
+    "standalone_baseline": {
+      "accuracy": 0.8604444444444445,
+      "precision": 0.9810650887573964,
+      "recall": 0.8546391752577319,
+      "f1": 0.9134986225895316,
+      "roc_auc": 0.9423811107416029
+    },
+    "stockmind_multi_agent": {
+      "accuracy": 0.5057777777777778,
+      "precision": 0.9882075471698113,
+      "recall": 0.43195876288659796,
+      "f1": 0.6011477761836442,
+      "roc_auc": 0.9322115064848687
+    }
+  },
+  "trading_simulation": {
+    "standalone_baseline": {
+      "cumulative_return": 0.31459834948503596,
+      "annualized_sharpe": 43.20483123829581,
+      "max_drawdown": 0.0,
+      "daily_portfolio_periods": 225
+    },
+    "stockmind_multi_agent": {
+      "cumulative_return": 0.15868573563405053,
+      "annualized_sharpe": 23.0440708620954,
+      "max_drawdown": -4.0851177185663445e-05,
+      "daily_portfolio_periods": 225
+    }
+  },
+  "diagnostics": {
+    "decision_consistency": 1.0,
+    "explanation_completeness": 1.0,
+    "average_evidence_items_per_decision": 7.0,
+    "average_claims_per_decision": 7.0,
+    "devils_advocate_challenge_rate": 0.6231111111111111,
+    "memory_records_retrieved_total": 3345
+  },
+  "confusion_matrices": {
+    "standalone_baseline": [
+      [
+        139,
+        16
+      ],
+      [
+        141,
+        829
+      ]
+    ],
+    "stockmind_multi_agent": [
+      [
+        150,
+        5
+      ],
+      [
+        551,
+        419
+      ]
+    ]
+  }
+}
