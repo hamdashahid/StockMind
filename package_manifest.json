@@ -1,0 +1,7 @@
+{
+  "project": "StockMind",
+  "data_type": "synthetic",
+  "training": "4 specialist classifiers + 1 standalone baseline",
+  "evaluation": "chronological held-out test split",
+  "reproducible": true
+}
